@@ -1,0 +1,668 @@
+{
+  "generatedAt": "2026-08-24T19:25:25.309Z",
+  "status": "unverified-multi-source-scan",
+  "refreshIntervalMs": 300000,
+  "sourceCount": 42,
+  "articleFetchLimit": 80,
+  "fetchedArticles": 80,
+  "matchedArticleCount": 703,
+  "notice": "Multi-source discovery scan only. Counts are deduplicated news/search/article matches, not official statistics or verified victim totals.",
+  "states": [
+    {
+      "id": "an",
+      "state": "Andaman and Nicobar Islands",
+      "cases": 1,
+      "verified": 0,
+      "minors": 0,
+      "avgReportLag": 1,
+      "risk": "watch",
+      "sourceCount": 1
+    },
+    {
+      "id": "ap",
+      "state": "Andhra Pradesh",
+      "cases": 19,
+      "verified": 0,
+      "minors": 11,
+      "avgReportLag": 1,
+      "risk": "critical",
+      "sourceCount": 19
+    },
+    {
+      "id": "ar",
+      "state": "Arunachal Pradesh",
+      "cases": 16,
+      "verified": 0,
+      "minors": 10,
+      "avgReportLag": 1,
+      "risk": "critical",
+      "sourceCount": 16
+    },
+    {
+      "id": "as",
+      "state": "Assam",
+      "cases": 30,
+      "verified": 0,
+      "minors": 17,
+      "avgReportLag": 1,
+      "risk": "critical",
+      "sourceCount": 30
+    },
+    {
+      "id": "br",
+      "state": "Bihar",
+      "cases": 27,
+      "verified": 0,
+      "minors": 3,
+      "avgReportLag": 1,
+      "risk": "critical",
+      "sourceCount": 27
+    },
+    {
+      "id": "ch",
+      "state": "Chandigarh",
+      "cases": 32,
+      "verified": 0,
+      "minors": 8,
+      "avgReportLag": 1,
+      "risk": "critical",
+      "sourceCount": 32
+    },
+    {
+      "id": "ct",
+      "state": "Chhattisgarh",
+      "cases": 26,
+      "verified": 0,
+      "minors": 15,
+      "avgReportLag": 1,
+      "risk": "critical",
+      "sourceCount": 26
+    },
+    {
+      "id": "dn",
+      "state": "Dadra and Nagar Haveli",
+      "cases": 0,
+      "verified": 0,
+      "minors": 0,
+      "avgReportLag": 0,
+      "risk": "watch",
+      "sourceCount": 0
+    },
+    {
+      "id": "dd",
+      "state": "Daman and Diu",
+      "cases": 1,
+      "verified": 0,
+      "minors": 0,
+      "avgReportLag": 1,
+      "risk": "watch",
+      "sourceCount": 1
+    },
+    {
+      "id": "dl",
+      "state": "Delhi",
+      "cases": 53,
+      "verified": 0,
+      "minors": 7,
+      "avgReportLag": 1,
+      "risk": "critical",
+      "sourceCount": 53
+    },
+    {
+      "id": "ga",
+      "state": "Goa",
+      "cases": 54,
+      "verified": 0,
+      "minors": 0,
+      "avgReportLag": 1,
+      "risk": "critical",
+      "sourceCount": 54
+    },
+    {
+      "id": "gj",
+      "state": "Gujarat",
+      "cases": 29,
+      "verified": 0,
+      "minors": 4,
+      "avgReportLag": 1,
+      "risk": "critical",
+      "sourceCount": 29
+    },
+    {
+      "id": "hr",
+      "state": "Haryana",
+      "cases": 29,
+      "verified": 0,
+      "minors": 17,
+      "avgReportLag": 1,
+      "risk": "critical",
+      "sourceCount": 29
+    },
+    {
+      "id": "hp",
+      "state": "Himachal Pradesh",
+      "cases": 11,
+      "verified": 0,
+      "minors": 4,
+      "avgReportLag": 1,
+      "risk": "critical",
+      "sourceCount": 11
+    },
+    {
+      "id": "jk",
+      "state": "Jammu and Kashmir",
+      "cases": 17,
+      "verified": 0,
+      "minors": 16,
+      "avgReportLag": 1,
+      "risk": "critical",
+      "sourceCount": 17
+    },
+    {
+      "id": "jh",
+      "state": "Jharkhand",
+      "cases": 27,
+      "verified": 0,
+      "minors": 9,
+      "avgReportLag": 1,
+      "risk": "critical",
+      "sourceCount": 27
+    },
+    {
+      "id": "ka",
+      "state": "Karnataka",
+      "cases": 33,
+      "verified": 0,
+      "minors": 6,
+      "avgReportLag": 1,
+      "risk": "critical",
+      "sourceCount": 33
+    },
+    {
+      "id": "kl",
+      "state": "Kerala",
+      "cases": 42,
+      "verified": 0,
+      "minors": 20,
+      "avgReportLag": 1,
+      "risk": "critical",
+      "sourceCount": 42
+    },
+    {
+      "id": "ld",
+      "state": "Lakshadweep",
+      "cases": 0,
+      "verified": 0,
+      "minors": 0,
+      "avgReportLag": 0,
+      "risk": "watch",
+      "sourceCount": 0
+    },
+    {
+      "id": "mp",
+      "state": "Madhya Pradesh",
+      "cases": 22,
+      "verified": 0,
+      "minors": 4,
+      "avgReportLag": 1,
+      "risk": "critical",
+      "sourceCount": 22
+    },
+    {
+      "id": "mh",
+      "state": "Maharashtra",
+      "cases": 25,
+      "verified": 0,
+      "minors": 12,
+      "avgReportLag": 1,
+      "risk": "critical",
+      "sourceCount": 25
+    },
+    {
+      "id": "mn",
+      "state": "Manipur",
+      "cases": 3,
+      "verified": 0,
+      "minors": 1,
+      "avgReportLag": 1,
+      "risk": "watch",
+      "sourceCount": 3
+    },
+    {
+      "id": "ml",
+      "state": "Meghalaya",
+      "cases": 16,
+      "verified": 0,
+      "minors": 8,
+      "avgReportLag": 1,
+      "risk": "critical",
+      "sourceCount": 16
+    },
+    {
+      "id": "mz",
+      "state": "Mizoram",
+      "cases": 3,
+      "verified": 0,
+      "minors": 2,
+      "avgReportLag": 1,
+      "risk": "watch",
+      "sourceCount": 3
+    },
+    {
+      "id": "nl",
+      "state": "Nagaland",
+      "cases": 4,
+      "verified": 0,
+      "minors": 3,
+      "avgReportLag": 1,
+      "risk": "high",
+      "sourceCount": 4
+    },
+    {
+      "id": "or",
+      "state": "Odisha",
+      "cases": 33,
+      "verified": 0,
+      "minors": 5,
+      "avgReportLag": 1,
+      "risk": "critical",
+      "sourceCount": 33
+    },
+    {
+      "id": "py",
+      "state": "Puducherry",
+      "cases": 0,
+      "verified": 0,
+      "minors": 0,
+      "avgReportLag": 0,
+      "risk": "watch",
+      "sourceCount": 0
+    },
+    {
+      "id": "pb",
+      "state": "Punjab",
+      "cases": 27,
+      "verified": 0,
+      "minors": 0,
+      "avgReportLag": 1,
+      "risk": "critical",
+      "sourceCount": 27
+    },
+    {
+      "id": "rj",
+      "state": "Rajasthan",
+      "cases": 12,
+      "verified": 0,
+      "minors": 1,
+      "avgReportLag": 1,
+      "risk": "critical",
+      "sourceCount": 12
+    },
+    {
+      "id": "sk",
+      "state": "Sikkim",
+      "cases": 3,
+      "verified": 0,
+      "minors": 1,
+      "avgReportLag": 1,
+      "risk": "watch",
+      "sourceCount": 3
+    },
+    {
+      "id": "tn",
+      "state": "Tamil Nadu",
+      "cases": 28,
+      "verified": 0,
+      "minors": 16,
+      "avgReportLag": 1,
+      "risk": "critical",
+      "sourceCount": 28
+    },
+    {
+      "id": "tg",
+      "state": "Telangana",
+      "cases": 25,
+      "verified": 0,
+      "minors": 13,
+      "avgReportLag": 1,
+      "risk": "critical",
+      "sourceCount": 25
+    },
+    {
+      "id": "tr",
+      "state": "Tripura",
+      "cases": 4,
+      "verified": 0,
+      "minors": 0,
+      "avgReportLag": 1,
+      "risk": "high",
+      "sourceCount": 4
+    },
+    {
+      "id": "up",
+      "state": "Uttar Pradesh",
+      "cases": 11,
+      "verified": 0,
+      "minors": 3,
+      "avgReportLag": 1,
+      "risk": "critical",
+      "sourceCount": 11
+    },
+    {
+      "id": "ut",
+      "state": "Uttarakhand",
+      "cases": 12,
+      "verified": 0,
+      "minors": 6,
+      "avgReportLag": 1,
+      "risk": "critical",
+      "sourceCount": 12
+    },
+    {
+      "id": "wb",
+      "state": "West Bengal",
+      "cases": 28,
+      "verified": 0,
+      "minors": 4,
+      "avgReportLag": 1,
+      "risk": "critical",
+      "sourceCount": 28
+    }
+  ],
+  "sourceSummary": [
+    {
+      "name": "Google News India search",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=rape%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO%20India",
+      "feedUrl": "https://news.google.com/rss/search?q=%28rape%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO%29%20India&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": null
+    },
+    {
+      "name": "The Hindu National",
+      "publisher": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/",
+      "feedUrl": "https://www.thehindu.com/news/national/feeder/default.rss",
+      "stateId": null
+    },
+    {
+      "name": "The Indian Express India",
+      "publisher": "The Indian Express",
+      "url": "https://indianexpress.com/section/india/",
+      "feedUrl": "https://indianexpress.com/section/india/feed/",
+      "stateId": null
+    },
+    {
+      "name": "Hindustan Times India News",
+      "publisher": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/india-news",
+      "feedUrl": "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml",
+      "stateId": null
+    },
+    {
+      "name": "NDTV India News",
+      "publisher": "NDTV",
+      "url": "https://www.ndtv.com/india",
+      "feedUrl": "https://feeds.feedburner.com/ndtvnews-india-news",
+      "stateId": null
+    },
+    {
+      "name": "Times of India India News",
+      "publisher": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/india",
+      "feedUrl": "https://timesofindia.indiatimes.com/rssfeeds/-2128936835.cms",
+      "stateId": null
+    },
+    {
+      "name": "Google News Andaman and Nicobar Islands",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Andaman%20and%20Nicobar%20Islands%22%20India%20when%3A30d",
+      "feedUrl": "https://news.google.com/rss/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Andaman%20and%20Nicobar%20Islands%22%20India%20when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": "an"
+    },
+    {
+      "name": "Google News Andhra Pradesh",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Andhra%20Pradesh%22%20India%20when%3A30d",
+      "feedUrl": "https://news.google.com/rss/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Andhra%20Pradesh%22%20India%20when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": "ap"
+    },
+    {
+      "name": "Google News Arunachal Pradesh",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Arunachal%20Pradesh%22%20India%20when%3A30d",
+      "feedUrl": "https://news.google.com/rss/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Arunachal%20Pradesh%22%20India%20when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": "ar"
+    },
+    {
+      "name": "Google News Assam",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Assam%22%20India%20when%3A30d",
+      "feedUrl": "https://news.google.com/rss/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Assam%22%20India%20when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": "as"
+    },
+    {
+      "name": "Google News Bihar",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Bihar%22%20India%20when%3A30d",
+      "feedUrl": "https://news.google.com/rss/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Bihar%22%20India%20when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": "br"
+    },
+    {
+      "name": "Google News Chandigarh",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Chandigarh%22%20India%20when%3A30d",
+      "feedUrl": "https://news.google.com/rss/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Chandigarh%22%20India%20when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": "ch"
+    },
+    {
+      "name": "Google News Chhattisgarh",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Chhattisgarh%22%20India%20when%3A30d",
+      "feedUrl": "https://news.google.com/rss/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Chhattisgarh%22%20India%20when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": "ct"
+    },
+    {
+      "name": "Google News Dadra and Nagar Haveli",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Dadra%20and%20Nagar%20Haveli%22%20India%20when%3A30d",
+      "feedUrl": "https://news.google.com/rss/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Dadra%20and%20Nagar%20Haveli%22%20India%20when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": "dn"
+    },
+    {
+      "name": "Google News Daman and Diu",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Daman%20and%20Diu%22%20India%20when%3A30d",
+      "feedUrl": "https://news.google.com/rss/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Daman%20and%20Diu%22%20India%20when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": "dd"
+    },
+    {
+      "name": "Google News Delhi",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Delhi%22%20India%20when%3A30d",
+      "feedUrl": "https://news.google.com/rss/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Delhi%22%20India%20when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": "dl"
+    },
+    {
+      "name": "Google News Goa",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Goa%22%20India%20when%3A30d",
+      "feedUrl": "https://news.google.com/rss/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Goa%22%20India%20when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": "ga"
+    },
+    {
+      "name": "Google News Gujarat",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Gujarat%22%20India%20when%3A30d",
+      "feedUrl": "https://news.google.com/rss/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Gujarat%22%20India%20when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": "gj"
+    },
+    {
+      "name": "Google News Haryana",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Haryana%22%20India%20when%3A30d",
+      "feedUrl": "https://news.google.com/rss/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Haryana%22%20India%20when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": "hr"
+    },
+    {
+      "name": "Google News Himachal Pradesh",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Himachal%20Pradesh%22%20India%20when%3A30d",
+      "feedUrl": "https://news.google.com/rss/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Himachal%20Pradesh%22%20India%20when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": "hp"
+    },
+    {
+      "name": "Google News Jammu and Kashmir",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Jammu%20and%20Kashmir%22%20India%20when%3A30d",
+      "feedUrl": "https://news.google.com/rss/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Jammu%20and%20Kashmir%22%20India%20when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": "jk"
+    },
+    {
+      "name": "Google News Jharkhand",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Jharkhand%22%20India%20when%3A30d",
+      "feedUrl": "https://news.google.com/rss/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Jharkhand%22%20India%20when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": "jh"
+    },
+    {
+      "name": "Google News Karnataka",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Karnataka%22%20India%20when%3A30d",
+      "feedUrl": "https://news.google.com/rss/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Karnataka%22%20India%20when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": "ka"
+    },
+    {
+      "name": "Google News Kerala",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Kerala%22%20India%20when%3A30d",
+      "feedUrl": "https://news.google.com/rss/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Kerala%22%20India%20when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": "kl"
+    },
+    {
+      "name": "Google News Lakshadweep",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Lakshadweep%22%20India%20when%3A30d",
+      "feedUrl": "https://news.google.com/rss/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Lakshadweep%22%20India%20when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": "ld"
+    },
+    {
+      "name": "Google News Madhya Pradesh",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Madhya%20Pradesh%22%20India%20when%3A30d",
+      "feedUrl": "https://news.google.com/rss/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Madhya%20Pradesh%22%20India%20when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": "mp"
+    },
+    {
+      "name": "Google News Maharashtra",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Maharashtra%22%20India%20when%3A30d",
+      "feedUrl": "https://news.google.com/rss/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Maharashtra%22%20India%20when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": "mh"
+    },
+    {
+      "name": "Google News Manipur",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Manipur%22%20India%20when%3A30d",
+      "feedUrl": "https://news.google.com/rss/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Manipur%22%20India%20when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": "mn"
+    },
+    {
+      "name": "Google News Meghalaya",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Meghalaya%22%20India%20when%3A30d",
+      "feedUrl": "https://news.google.com/rss/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Meghalaya%22%20India%20when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": "ml"
+    },
+    {
+      "name": "Google News Mizoram",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Mizoram%22%20India%20when%3A30d",
+      "feedUrl": "https://news.google.com/rss/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Mizoram%22%20India%20when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": "mz"
+    },
+    {
+      "name": "Google News Nagaland",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Nagaland%22%20India%20when%3A30d",
+      "feedUrl": "https://news.google.com/rss/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Nagaland%22%20India%20when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": "nl"
+    },
+    {
+      "name": "Google News Odisha",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Odisha%22%20India%20when%3A30d",
+      "feedUrl": "https://news.google.com/rss/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Odisha%22%20India%20when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": "or"
+    },
+    {
+      "name": "Google News Puducherry",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Puducherry%22%20India%20when%3A30d",
+      "feedUrl": "https://news.google.com/rss/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Puducherry%22%20India%20when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": "py"
+    },
+    {
+      "name": "Google News Punjab",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Punjab%22%20India%20when%3A30d",
+      "feedUrl": "https://news.google.com/rss/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Punjab%22%20India%20when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": "pb"
+    },
+    {
+      "name": "Google News Rajasthan",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Rajasthan%22%20India%20when%3A30d",
+      "feedUrl": "https://news.google.com/rss/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Rajasthan%22%20India%20when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": "rj"
+    },
+    {
+      "name": "Google News Sikkim",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Sikkim%22%20India%20when%3A30d",
+      "feedUrl": "https://news.google.com/rss/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Sikkim%22%20India%20when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": "sk"
+    },
+    {
+      "name": "Google News Tamil Nadu",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Tamil%20Nadu%22%20India%20when%3A30d",
+      "feedUrl": "https://news.google.com/rss/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Tamil%20Nadu%22%20India%20when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": "tn"
+    },
+    {
+      "name": "Google News Telangana",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Telangana%22%20India%20when%3A30d",
+      "feedUrl": "https://news.google.com/rss/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Telangana%22%20India%20when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": "tg"
+    },
+    {
+      "name": "Google News Tripura",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Tripura%22%20India%20when%3A30d",
+      "feedUrl": "https://news.google.com/rss/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Tripura%22%20India%20when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": "tr"
+    },
+    {
+      "name": "Google News Uttar Pradesh",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Uttar%20Pradesh%22%20India%20when%3A30d",
+      "feedUrl": "https://news.google.com/rss/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Uttar%20Pradesh%22%20India%20when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": "up"
+    },
+    {
+      "name": "Google News Uttarakhand",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Uttarakhand%22%20India%20when%3A30d",
+      "feedUrl": "https://news.google.com/rss/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22Uttarakhand%22%20India%20when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": "ut"
+    },
+    {
+      "name": "Google News West Bengal",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22West%20Bengal%22%20India%20when%3A30d",
+      "feedUrl": "https://news.google.com/rss/search?q=(%22rape%22%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO)%20%22West%20Bengal%22%20India%20when%3A30d&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "stateId": "wb"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "lastReviewed": "2026-07-06",
+  "notice": "The current dashboard ships with prototype data. Feed-scanned items are not official statistics until deduplicated, source-checked, and analyst-reviewed.",
+  "officialReferences": [
+    {
+      "name": "National Crime Records Bureau",
+      "publisher": "Ministry of Home Affairs, Government of India",
+      "url": "https://www.ncrb.gov.in/",
+      "purpose": "Primary national crime statistics and Crime in India publications."
+    },
+    {
+      "name": "NCRB profile",
+      "publisher": "Ministry of Home Affairs",
+      "url": "https://www.mha.gov.in/en/national-crime-records-bureau-ncrb",
+      "purpose": "Official ministry page for NCRB."
+    },
+    {
+      "name": "NCRB datasets",
+      "publisher": "Open Government Data Platform India",
+      "url": "https://www.data.gov.in/ministrydepartment/National%20Crime%20Records%20Bureau%20%28NCRB%29",
+      "purpose": "Public datasets published through data.gov.in."
+    },
+    {
+      "name": "Press Information Bureau",
+      "publisher": "Government of India",
+      "url": "https://www.pib.gov.in/",
+      "purpose": "Government press releases and policy updates."
+    },
+    {
+      "name": "eCourts Services",
+      "publisher": "Government of India",
+      "url": "https://services.ecourts.gov.in/",
+      "purpose": "Court status and case-progress verification where legally appropriate."
+    },
+    {
+      "name": "Rajya Sabha unstarred question 1119 annexure",
+      "publisher": "Parliament of India",
+      "url": "https://sansad.in/getFile/annex/266/AU1119_bGpZrf.pdf?source=pqars",
+      "purpose": "State/UT-wise rape case registration, charge-sheeting, and trial-completion reference for 2018-2022."
+    }
+  ],
+  "courtAndLegalReferences": [
+    {
+      "name": "Supreme Court of India",
+      "publisher": "Supreme Court of India",
+      "url": "https://www.sci.gov.in/",
+      "purpose": "Judgment and order references when a public case reaches the Supreme Court."
+    },
+    {
+      "name": "Judgments portal",
+      "publisher": "eCourts / Government of India",
+      "url": "https://judgments.ecourts.gov.in/",
+      "purpose": "Public judgment search where legally appropriate and available."
+    },
+    {
+      "name": "National Legal Services Authority",
+      "publisher": "NALSA",
+      "url": "https://nalsa.gov.in/",
+      "purpose": "Victim compensation, legal aid, and survivor-support reference."
+    }
+  ],
+  "searchStrategy": [
+    {
+      "name": "State-wise Google News search",
+      "publisher": "Google News",
+      "url": "https://news.google.com/",
+      "purpose": "Generated per-state searches for rape, sexual assault, gang rape, and POCSO signals. These are discovery signals, not verified statistics."
+    }
+  ],
+  "newsFeeds": [
+    {
+      "name": "Google News India search",
+      "publisher": "Google News",
+      "url": "https://news.google.com/search?q=rape%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO%20India",
+      "feedUrl": "https://news.google.com/rss/search?q=%28rape%20OR%20%22sexual%20assault%22%20OR%20%22gang%20rape%22%20OR%20POCSO%29%20India&hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "purpose": "Broad discovery feed. Must be corroborated before publication."
+    },
+    {
+      "name": "The Hindu National",
+      "publisher": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/",
+      "feedUrl": "https://www.thehindu.com/news/national/feeder/default.rss",
+      "purpose": "National reporting feed."
+    },
+    {
+      "name": "The Indian Express India",
+      "publisher": "The Indian Express",
+      "url": "https://indianexpress.com/section/india/",
+      "feedUrl": "https://indianexpress.com/section/india/feed/",
+      "purpose": "National reporting feed."
+    },
+    {
+      "name": "Hindustan Times India News",
+      "publisher": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/india-news",
+      "feedUrl": "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml",
+      "purpose": "National reporting feed."
+    },
+    {
+      "name": "NDTV India News",
+      "publisher": "NDTV",
+      "url": "https://www.ndtv.com/india",
+      "feedUrl": "https://feeds.feedburner.com/ndtvnews-india-news",
+      "purpose": "National reporting feed."
+    },
+    {
+      "name": "Times of India India News",
+      "publisher": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/india",
+      "feedUrl": "https://timesofindia.indiatimes.com/rssfeeds/-2128936835.cms",
+      "purpose": "National reporting feed."
+    }
+  ]
+}
